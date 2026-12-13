@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Huzaif Shaikh | Playmaker Tactical Playbook</title>
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
   <div class="playbook-shell">
@@ -41,6 +41,7 @@
     ========================================================== -->
     <section class="playbook-page active" data-page="0">
       <div class="cover-hero">
+        <img class="cover-pixel-art" src="assets/hero-pixel.png" alt="Pixel-art illustration of Huzaif playing football on a sunny pitch" />
         <div class="cover-hero-overlay">
           <div class="cover-intro">
             <p class="eyebrow">CAREERS LAB PORTFOLIO · 2026 EDITION</p>
@@ -630,35 +631,7 @@
     </section>
   </div>
 
-  <script src="script.js?v=2"></script>
-<script>
-// Replaces the ball footer; reuses the top nav buttons so script.js still does the page switching.
-window.addEventListener('load', () => {
-  const names = ['Home','About Me','Learn More','Learned From Others','Industry','Beyond the Classroom','How I Developed','Where Next?'];
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const wipe = document.createElement('div');
-  wipe.className = 'wipe';
-  wipe.innerHTML = '<div><span></span><strong></strong><i></i></div>';
-  document.body.appendChild(wipe);
-  let busy = false;
-  const go = n => {
-    const move = () => { document.querySelector(`.dot-btn[data-goto="${n}"]`).click(); window.scrollTo({top: 0, behavior: 'instant'}); };
-    if (still) return move();
-    if (busy) return;
-    busy = true;
-    wipe.querySelector('span').textContent = n ? '0' + n : 'HS';
-    wipe.querySelector('strong').textContent = names[n];
-    wipe.classList.add('run');
-    setTimeout(move, 450);
-    setTimeout(() => { wipe.classList.remove('run'); busy = false; }, 1000);
-  };
-  document.querySelectorAll('.kick-footer').forEach(f => {
-    const p = +f.dataset.prev, n = +f.dataset.next;
-    f.innerHTML = `<button type="button" class="pager prev"><small>\u2190 Previous</small><b>${names[p]}</b></button><button type="button" class="pager next"><small>Next \u2192</small><b>${names[n]}</b></button>`;
-    f.querySelector('.prev').onclick = e => { e.stopPropagation(); go(p); };
-    f.querySelector('.next').onclick = e => { e.stopPropagation(); go(n); };
-  });
-});
-</script>
+  <script src="script.js?v=9"></script>
+
 </body>
 </html>
