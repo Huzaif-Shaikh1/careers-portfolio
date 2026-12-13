@@ -67,14 +67,36 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+ 
   // Page-to-page previous/next controls.
-  document.querySelectorAll('.kick-footer').forEach(footer => {
-    const previous = Number(footer.dataset.prev ?? 0);
-    const next = Number(footer.dataset.next ?? 0);
-    footer.innerHTML = `<button type="button" class="pager prev"><small>← Previous</small><b>${names[previous]}</b></button><button type="button" class="pager next"><small>Next →</small><b>${names[next]}</b></button>`;
-    footer.querySelector('.prev').addEventListener('click', () => showPage(previous));
-    footer.querySelector('.next').addEventListener('click', () => showPage(next));
+  pages.forEach((page, index) => {
+    const footers = page.querySelectorAll('.kick-footer');
+
+    footers.forEach(footer => {
+      const previous = Math.max(0, index - 1);
+      const next = Math.min(pages.length - 1, index + 1);
+
+      footer.innerHTML = `
+        <button type="button" class="pager prev" ${index === 0 ? 'disabled' : ''}>
+          <small>← Previous</small>
+          <b>${index === 0 ? 'Home' : names[previous]}</b>
+        </button>
+        <button type="button" class="pager next" ${index === pages.length - 1 ? 'disabled' : ''}>
+          <small>Next →</small>
+          <b>${index === pages.length - 1 ? 'End' : names[next]}</b>
+        </button>
+      `;
+
+      footer.querySelector('.prev').addEventListener('click', () => {
+        if (index > 0) showPage(previous);
+      });
+
+      footer.querySelector('.next').addEventListener('click', () => {
+        if (index < pages.length - 1) showPage(next);
+      });
+    });
   });
+
 
   // Interactive football-role analogy.
   const roleCopy = {
