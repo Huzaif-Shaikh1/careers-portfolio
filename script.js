@@ -1,142 +1,96 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const pages = Array.from(document.querySelectorAll(".playbook-page"));
-  const dotButtons = Array.from(document.querySelectorAll(".dot-btn"));
-  const pageCounter = document.getElementById("page-counter");
-  const toggleAllBtn = document.getElementById("toggle-all-btn");
-  const hoverReadout = document.getElementById("pitch-hover-readout");
+document.addEventListener('DOMContentLoaded', () => {
+  const pages = [...document.querySelectorAll('.playbook-page')];
+  const navButtons = [...document.querySelectorAll('.dot-btn[data-goto]')];
+  const counter = document.getElementById('page-counter');
+  const allButton = document.getElementById('toggle-all-btn');
+  const names = ['Home','About Me','Learn More','Learned From Others','Industry','Beyond the Classroom','How I Developed','Where Next?'];
+  let current = 0;
+  let showingAll = false;
 
-  const pageTitles = [
-    "Pitch Cover",
-    "01 About Me",
-    "02 Learn More",
-    "03 Learned From Others",
-    "04 Industry Engagement",
-    "05 Beyond the Classroom",
-    "06 How I Developed",
-    "07 Where Next?"
-  ];
-
-  let currentPage = 0;
-
-  function goToPage(index) {
-    if (document.body.classList.contains("show-all-pages")) {
-      document.body.classList.remove("show-all-pages");
-      if (toggleAllBtn) toggleAllBtn.textContent = "View All / Print PDF";
-    }
-
-    currentPage = Math.max(0, Math.min(pages.length - 1, index));
-
+  function showPage(index, shouldScroll = true) {
+    const next = Math.max(0, Math.min(7, Number(index)));
+    showingAll = false;
     pages.forEach((page, i) => {
-      page.classList.toggle("active", i === currentPage);
+      page.classList.remove('view-all');
+      page.classList.toggle('active', i === next);
+      page.setAttribute('aria-hidden', i === next ? 'false' : 'true');
     });
-
-    dotButtons.forEach((btn, i) => {
-      btn.classList.toggle("active", i === currentPage);
+    navButtons.forEach(button => {
+      const active = Number(button.dataset.goto) === next;
+      button.classList.toggle('active', active);
+      if (active) button.setAttribute('aria-current','page');
+      else button.removeAttribute('aria-current');
     });
-
-    if (pageCounter) {
-      const padded = String(currentPage).padStart(2, "0");
-      pageCounter.textContent = `PAGE ${padded} / 07`;
-    }
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    current = next;
+    if (counter) counter.textContent = `PAGE ${String(next).padStart(2,'0')} / 07`;
+    if (allButton) allButton.textContent = 'View All / Print PDF';
+    if (shouldScroll) window.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
   }
 
-  // Global delegated click handler for all [data-goto] buttons and SVG pitch nodes
-  document.addEventListener("click", (e) => {
-    const gotoTarget = e.target.closest("[data-goto]");
-    if (gotoTarget) {
-      const target = parseInt(gotoTarget.getAttribute("data-goto"), 10);
-      if (!Number.isNaN(target)) {
-        goToPage(target);
-      }
+  function viewAll() {
+    showingAll = !showingAll;
+    pages.forEach((page, i) => {
+      page.classList.toggle('active', false);
+      page.classList.toggle('view-all', showingAll);
+      page.setAttribute('aria-hidden', showingAll ? 'false' : (i === current ? 'false' : 'true'));
+    });
+    if (!showingAll) showPage(current, false);
+    else {
+      if (allButton) allButton.textContent = 'Return to Pages';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+  }
+
+  navButtons.forEach(button => button.addEventListener('click', () => showPage(button.dataset.goto)));
+  document.querySelectorAll('[data-goto]:not(.dot-btn)').forEach(button => {
+    button.addEventListener('click', () => showPage(button.dataset.goto));
+  });
+  if (allButton) allButton.addEventListener('click', () => {
+    if (showingAll) viewAll();
+    else { viewAll(); }
+  });
+
+  // Keyboard-accessible tactical pitch navigation.
+  document.querySelectorAll('.pitch-node[data-goto]').forEach(node => {
+    const open = () => showPage(node.dataset.goto);
+    node.addEventListener('click', open);
+    node.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); open(); }
+    });
+    const readout = document.getElementById('pitch-hover-readout');
+    if (readout && node.dataset.desc) {
+      const original = readout.innerHTML;
+      node.addEventListener('mouseenter', () => { readout.textContent = node.dataset.desc; });
+      node.addEventListener('mouseleave', () => { readout.innerHTML = original; });
+      node.addEventListener('focus', () => { readout.textContent = node.dataset.desc; });
+      node.addEventListener('blur', () => { readout.innerHTML = original; });
     }
   });
 
-  // Pitch node hover preview on Cover Page
-  document.querySelectorAll(".pitch-node").forEach((node) => {
-    node.style.pointerEvents = "all";
-    node.addEventListener("mouseenter", () => {
-      const desc = node.getAttribute("data-desc");
-      if (hoverReadout && desc) {
-        hoverReadout.textContent = desc;
-      }
-    });
+  // Page-to-page previous/next controls.
+  document.querySelectorAll('.kick-footer').forEach(footer => {
+    const previous = Number(footer.dataset.prev ?? 0);
+    const next = Number(footer.dataset.next ?? 0);
+    footer.innerHTML = `<button type="button" class="pager prev"><small>← Previous</small><b>${names[previous]}</b></button><button type="button" class="pager next"><small>Next →</small><b>${names[next]}</b></button>`;
+    footer.querySelector('.prev').addEventListener('click', () => showPage(previous));
+    footer.querySelector('.next').addEventListener('click', () => showPage(next));
   });
 
-  // Build interactive "Kick the Ball to Next Page" footers on Pages 01-07
-  document.querySelectorAll(".kick-footer").forEach((footer) => {
-    const nextIdx = parseInt(footer.getAttribute("data-next"), 10);
-    const prevIdx = parseInt(footer.getAttribute("data-prev"), 10);
-    const nextLabel = pageTitles[nextIdx] || "Next Page";
-    const prevLabel = pageTitles[prevIdx] || "Previous Page";
-
-    footer.innerHTML = `
-      <button type="button" class="kick-nav-btn prev-btn">← ${prevLabel}</button>
-      <div class="kick-lane" role="button" tabindex="0" aria-label="Kick ball to ${nextLabel}">
-        <span class="kick-ball" aria-hidden="true">⚽</span>
-        <span class="kick-prompt">Click ball to pass → ${nextLabel}</span>
-        <span class="kick-goal" aria-hidden="true">🥅</span>
-      </div>
-    `;
-
-    footer.querySelector(".prev-btn").addEventListener("click", () => {
-      goToPage(prevIdx);
-    });
-
-    const lane = footer.querySelector(".kick-lane");
-    const triggerKick = () => {
-      if (lane.classList.contains("kicking")) return;
-      lane.classList.add("kicking");
-      setTimeout(() => {
-        lane.classList.remove("kicking");
-        goToPage(nextIdx);
-      }, 480);
-    };
-
-    lane.addEventListener("click", triggerKick);
-    lane.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        triggerKick();
-      }
-    });
-  });
-
-  // Toggle "View All Pages / Print PDF" mode
-  if (toggleAllBtn) {
-    toggleAllBtn.addEventListener("click", () => {
-      const showingAll = document.body.classList.toggle("show-all-pages");
-      toggleAllBtn.textContent = showingAll ? "Back to Playbook Pages" : "View All / Print PDF";
-      if (showingAll && pageCounter) {
-        pageCounter.textContent = "ALL PAGES";
-      } else {
-        goToPage(currentPage);
-      }
-    });
-  }
-
-  // Interactive Playmaker Role Switcher inside Page 01
-  const roleDescriptions = {
-    playmaker:
-      "<strong>Playmaker Vision → System Architecture:</strong> Just like scanning the pitch before receiving the ball, I map out how components connect, linking frontend apps, APIs, and AWS infrastructure cleanly before writing code.",
-    engine:
-      "<strong>Box-to-Box Engine → Automated CI/CD:</strong> Covering every blade of grass from build to production, I automate testing, Docker builds, health checks, and safe rollbacks using GitHub Actions and AWS.",
-    anchor:
-      "<strong>Defensive Anchor → Production Reliability:</strong> Protecting the backline means catching edge cases early, writing clean memory-safe C and Java code, and verifying services stay online under load.",
-    comms:
-      "<strong>Captain's Comms → Agile Teamwork:</strong> Keeping teammates organised on the pitch translates directly into clear pull requests, structured Git branches, and transparent sprint communication."
+  // Interactive football-role analogy.
+  const roleCopy = {
+    playmaker: '<strong>Playmaker Vision → System Architecture:</strong> Just like scanning the pitch before receiving the ball, I map out how components connect, linking frontend apps, APIs, and AWS infrastructure cleanly before writing code.',
+    engine: '<strong>Box-to-Box Work Rate → CI/CD:</strong> I keep work moving through each stage, from writing code and running automated checks to deploying and monitoring the result.',
+    anchor: '<strong>Anchor Reliability → Testing:</strong> I focus on the foundations: dependable code, clear error handling, health checks and safe rollbacks.',
+    comms: '<strong>Team Communication → Collaboration:</strong> I use clear updates, useful pull requests and regular check-ins so teammates understand what is changing and why.'
   };
-
-  const readout = document.getElementById("tactical-readout");
-  document.querySelectorAll(".pitch-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".pitch-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      const role = btn.getAttribute("data-role");
-      if (readout && roleDescriptions[role]) {
-        readout.innerHTML = roleDescriptions[role];
-      }
+  const readout = document.getElementById('tactical-readout');
+  document.querySelectorAll('.pitch-btn[data-role]').forEach(button => {
+    button.addEventListener('click', () => {
+      document.querySelectorAll('.pitch-btn').forEach(item => item.classList.toggle('active', item === button));
+      if (readout) readout.innerHTML = roleCopy[button.dataset.role] || roleCopy.playmaker;
     });
   });
+
+  // View all is also a convenient print entry point (Ctrl/Cmd+P remains available).
+  showPage(0, false);
 });
