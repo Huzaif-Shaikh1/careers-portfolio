@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huzaif Shaikh | Playmaker Tactical Playbook</title>
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body>
+  <div class="playbook-shell">
+    <!-- TOP PERSISTENT PLAYBOOK HEADER -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="crest-btn" data-goto="0" title="Return to Tactical Pitch Cover">HS</button>
+        <div>
+          <span class="topbar-title">Huzaif Shaikh · ISE Playbook</span>
+          <span class="topbar-sub">BSc/MSc Immersive Software Engineering · University of Limerick</span>
+        </div>
+      </div>
+
+      <nav class="page-dots" aria-label="Playbook pages">
+        <button type="button" class="dot-btn active" data-goto="0">Home</button>
+        <button type="button" class="dot-btn" data-goto="1" title="Section 01">About Me</button>
+        <button type="button" class="dot-btn" data-goto="2" title="Section 02">Values</button>
+        <button type="button" class="dot-btn" data-goto="3" title="Section 03">From Others</button>
+        <button type="button" class="dot-btn" data-goto="4" title="Section 04">Industry</button>
+        <button type="button" class="dot-btn" data-goto="5" title="Section 05">Beyond</button>
+        <button type="button" class="dot-btn" data-goto="6" title="Section 06">Growth</button>
+        <button type="button" class="dot-btn" data-goto="7" title="Section 07">Goals</button>
+      </nav>
+
+      <div class="topbar-right">
+        <a class="top-linkedin" href="https://www.linkedin.com/in/huzaif-shaikh-b07063449" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <span id="page-counter" class="page-pill">PAGE 00 / 07</span>
+        <button type="button" id="toggle-all-btn" class="mode-btn">View All / Print PDF</button>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         PAGE 00: COVER & INTERACTIVE TACTICAL FOOTBALL PITCH
+    ========================================================== -->
+    <section class="playbook-page active" data-page="0">
+      <div class="cover-hero">
+        <div class="cover-hero-overlay">
+          <div class="cover-intro">
+            <p class="eyebrow">CAREERS LAB PORTFOLIO · 2026 EDITION</p>
+            <h1>The Playmaker's<br /><span>Engineering Playbook</span></h1>
+            <p class="lead">
+              First-year Immersive Software Engineering student at UL and cup-winning midfielder for UL Wolves and Avenue United Ennis. Click any position on the tactical board below to open each section of my portfolio.
+            </p>
+            <div class="cover-actions">
+              <button type="button" class="btn btn-primary" data-goto="1">Kick Off: 01 About Me →</button>
+              <a href="assets/Huzaif_Shaikh_CV.pdf" target="_blank" rel="noopener" class="btn btn-glass">View CV (PDF)</a>
+              <a href="https://www.linkedin.com/in/huzaif-shaikh-b07063449" target="_blank" rel="noopener" class="btn btn-glass">LinkedIn ↗</a>
+              <a href="https://github.com/Huzaif-Shaikh1" target="_blank" rel="noopener" class="btn btn-glass">GitHub ↗</a>
+            </div>
+          </div>
+
+          <aside class="scouting-card">
+            <div class="scouting-card-top">MATCHDAY SCOUTING REPORT</div>
+            <ul class="scouting-stats">
+              <li><span>Role</span><strong>Midfielder / Playmaker</strong></li>
+              <li><span>Clubs</span><strong>UL Wolves · Avenue United</strong></li>
+              <li><span>Stack</span><strong>Java · C · AWS · Docker · Git</strong></li>
+              <li><span>Base</span><strong>Ennis, Co. Clare, Ireland</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 7-POSITION TACTICAL PITCH -->
+      <div class="pitch-board-card">
+        <div class="pitch-board-header">
+          <div>
+            <span class="mono-tag">TACTICAL TABLE OF CONTENTS · SEVEN SECTIONS</span>
+            <h2>The Formation, Annotated</h2>
+            <p class="muted">Hover over a player position to preview the section; click any position to open that page.</p>
+          </div>
+          <div id="pitch-hover-readout" class="hover-readout">
+            <strong>Tactical Board:</strong> Click any numbered position on the pitch to open that portfolio section.
+          </div>
+        </div>
+
+        <div class="pitch-stage">
+          <svg class="tactical-svg" viewBox="0 0 900 540" role="img" aria-label="Interactive tactical football pitch navigation">
+<rect x="10" y="10" width="880" height="520" rx="16" fill="#0f2d1f"/>
+<rect x="120" y="10" width="110" height="520" fill="#123524"/>
+<rect x="340" y="10" width="110" height="520" fill="#123524"/>
+<rect x="560" y="10" width="110" height="520" fill="#123524"/>
+<g fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2">
+<rect x="26" y="26" width="848" height="488"/><line x1="450" y1="26" x2="450" y2="514"/><circle cx="450" cy="270" r="92"/>
+<rect x="26" y="135" width="128" height="270"/><rect x="26" y="205" width="48" height="130"/><path d="M154 222 A62 62 0 0 1 154 318"/>
+<rect x="746" y="135" width="128" height="270"/><rect x="826" y="205" width="48" height="130"/><path d="M746 222 A62 62 0 0 0 746 318"/>
+<path d="M26 42 A16 16 0 0 0 42 26 M858 26 A16 16 0 0 0 874 42 M874 498 A16 16 0 0 0 858 514 M42 514 A16 16 0 0 0 26 498"/></g>
+<path class="passing-lanes" d="M95 270 L260 135 L450 270 L640 135 L805 270 M95 270 L260 405 L450 270 L640 405 L805 270" fill="none" stroke="#3ddc97" stroke-width="2" stroke-dasharray="6 8" opacity="0.55"/>
+<g class="pitch-node" data-goto="1" data-desc="01 · About Me: Full scouting bio, technical stack, and playmaker mindset." transform="translate(95, 270)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">01</text></g><rect x="-43.0" y="40" width="86" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">About Me</text></g>
+<g class="pitch-node" data-goto="2" data-desc="02 · Learn More: Core professional values backed by DevOps and retail ownership." transform="translate(260, 135)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">02</text></g><rect x="-50.0" y="40" width="100" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">Learn More</text></g>
+<g class="pitch-node" data-goto="3" data-desc="03 · What I Learned From Others: Reflections on Sinead English, Eoin O'Brien, Gillian Place, and Brian Flynn." transform="translate(260, 405)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">03</text></g><rect x="-82.5" y="40" width="165" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">Learned From Others</text></g>
+<g class="pitch-node" data-goto="4" data-desc="04 · Industry Engagement: Live product building at John Hill's Whop workshop." transform="translate(450, 270)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">04</text></g><rect x="-43.0" y="40" width="86" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">Industry</text></g>
+<g class="pitch-node" data-goto="5" data-desc="05 · Beyond the Classroom: UL Wolves cup win, Ennis Town National Cup run, Avenue United and coaching." transform="translate(640, 135)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">05</text></g><rect x="-86.0" y="40" width="172" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">Beyond the Classroom</text></g>
+<g class="pitch-node" data-goto="6" data-desc="06 · How I Developed This Year: Glucksman Library Toolkit (96.43%), AWS CI/CD DevOps, and Java Linux systems." transform="translate(640, 405)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">06</text></g><rect x="-68.0" y="40" width="136" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">How I Developed</text></g>
+<g class="pitch-node" data-goto="7" data-desc="07 · Where Am I Going Next: 12-month Residency 1 roadmap, LeetCode plan, and reading list." transform="translate(805, 270)" tabindex="0"><g class="node-inner"><circle r="30" class="node-ring"/><text y="6" text-anchor="middle" class="node-num">07</text></g><rect x="-53.5" y="40" width="107" height="26" rx="13" class="node-label-bg"/><text y="57" text-anchor="middle" class="node-label">Where Next?</text></g>
+</svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 01: ABOUT ME
+    ========================================================== -->
+    <section class="playbook-page" data-page="1">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 01 / 07</span>
+          <h2>01. About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="profile-sidebar">
+            <div class="polaroid-card tilt-left">
+              <div class="tape"></div>
+              <img src="assets/profile.jpg" alt="Huzaif Shaikh headshot" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="photo-fallback"><span>HS</span><small>assets/profile.jpg</small></div>
+              <p class="polaroid-caption">Huzaif Shaikh · First-Year ISE @ UL</p>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/huzaif-shaikh-b07063449" target="_blank" rel="noopener" class="btn btn-primary">LinkedIn Profile ↗</a>
+              <a href="https://github.com/Huzaif-Shaikh1" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile ↗</a>
+              <a href="assets/Huzaif_Shaikh_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Download CV (PDF)</a>
+              <a href="mailto:huzaifshaikh0205@gmail.com" class="btn btn-ghost">huzaifshaikh0205@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="about-body">
+            <p>I'm a first-year Immersive Software Engineering (ISE) student at the University of Limerick. Before this I did a Software Development PLC at Limerick FET (Mulgrave Campus). I like building things that work properly and have been tested, whether that's a containerised web app with a CI/CD pipeline on AWS or a small Linux tool written in Java or C.</p>
+            <p>Away from college, I'm usually playing football. I play midfield for the UL Wolves freshers, where we recently won a cup together, and for Avenue United in Ennis. Before that I had some great seasons with Ennis Town FC, including a run to the National Cup Round of 16. I've picked up Player of the Tournament, Most Assists and Best Playmaker along the way. On the pitch I try to see the whole picture, keep my teammates in the loop and stay calm under pressure.</p>
+            <p>I want people to see me as someone reliable and curious, who cares about doing things well and is easy to work with. Right now I'm getting ready for my <strong>Residency 1 placement in software engineering or cloud/DevOps</strong>, where I hope to work on real systems and learn from the team around me.</p>
+
+            <div class="skills-block">
+              <h3>Core Technical Stack</h3>
+              <div class="skill-pills">
+                <span>Java</span>
+                <span>C</span>
+                <span>TypeScript / JS</span>
+                <span>HTML &amp; CSS</span>
+                <span>Docker</span>
+                <span>AWS (S3, CloudFront, ECS, ECR)</span>
+                <span>GitHub Actions CI/CD</span>
+                <span>Git &amp; Pull Requests</span>
+                <span>Linux &amp; Bash</span>
+              </div>
+            </div>
+
+            <!-- Interactive Playmaker Tactical Board -->
+            <div class="tactical-widget">
+              <div class="widget-header">⚡ INTERACTIVE PLAYMAKER BOARD (CLICK A ROLE)</div>
+              <div class="pitch-buttons" role="group" aria-label="Select football role">
+                <button type="button" class="pitch-btn active" data-role="playmaker">10 · Playmaker (Vision)</button>
+                <button type="button" class="pitch-btn" data-role="engine">8 · Box-to-Box (CI/CD)</button>
+                <button type="button" class="pitch-btn" data-role="anchor">6 · Anchor (Reliability)</button>
+                <button type="button" class="pitch-btn" data-role="comms">C · Team Comms</button>
+              </div>
+              <p id="tactical-readout" class="tactical-readout">
+                <strong>Playmaker Vision → System Architecture:</strong> Just like scanning the pitch before receiving the ball, I map out how components connect, linking frontend apps, APIs, and AWS infrastructure cleanly before writing code.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- KICK TO NEXT PAGE FOOTER -->
+      <div class="kick-footer" data-next="2" data-prev="0"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 02: LEARN MORE
+    ========================================================== -->
+    <section class="playbook-page" data-page="2">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 02 / 07</span>
+          <h2>02. Learn More</h2>
+        </div>
+        <p class="section-intro">Three values shape how I work. They come from college projects, part-time jobs and a lot of football.</p>
+
+        <div class="values-grid">
+          <article class="value-item">
+            <h3>01. Own the Outcome, Not Just the Task</h3>
+            <p>If I take something on, I want people to be able to rely on it, whether that's opening a shop in the morning in Ennis or putting a web app live on AWS. In my CS4421 DevOps project, I set up automated checks, health endpoints and a rollback drill, so a broken release recovered automatically with zero downtime. My retail and repair jobs at Ipear, Gadget Repair and Homesavers taught me something similar: when a customer has a problem, you deal with it instead of passing it on. On residency, I want to be trusted to see a feature through and check that it actually works.</p>
+          </article>
+
+          <article class="value-item">
+            <h3>02. Collaborative Teamwork &amp; Clear Communication</h3>
+            <p>Playing central midfield for UL Wolves, Avenue United and Ennis Town FC has taught me that a team only works if people talk. A playmaker links everyone up and creates space for others. I tried to do that in our Computer Organisation team project, where we built a Linux System Information tool in Java. We used separate Git branches, clear pull requests and regular check-ins, and brought the CPU, cache, memory and device parts together without merge conflicts.</p>
+          </article>
+
+          <article class="value-item">
+            <h3>03. Steady Growth Through Practical Building</h3>
+            <p>Moving from a PLC into ISE meant learning a lot of new things quickly. I learn best by building. Linux terminals, Docker, memory management in C and hardware inspection in Java all felt strange at first. Breaking them into small pieces and testing each one is what made them click, and I expect to use the same approach with new codebases on residency.</p>
+          </article>
+        </div>
+      </article>
+
+      <div class="kick-footer" data-next="3" data-prev="1"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 03: WHAT I LEARNED FROM OTHERS
+    ========================================================== -->
+    <section class="playbook-page" data-page="3">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 03 / 07</span>
+          <h2>03. What I Learned From Others</h2>
+        </div>
+        <p class="section-intro">
+          Careers Lab workshops with recruitment specialists, startup founders, and industry speakers gave me practical lessons on planning, collaboration, and building products that last.
+        </p>
+
+        <div class="speaker-list">
+          <!-- Speaker 1: Sinead English -->
+          <article class="speaker-entry">
+            <div class="speaker-header">
+              <div class="talk-meta">CAREERS LAB WORKSHOP · SINEAD ENGLISH (FOUNDER &amp; CEO, HILT)</div>
+              <h3>Structured Preparation Separates Good Candidates from Great Ones</h3>
+            </div>
+            <div class="speaker-split">
+              <div class="polaroid-card tilt-left">
+                <div class="tape"></div>
+                <img src="assets/sinead-english.jpg" alt="Sinead English Hilt interview workshop at UL" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">Sinead English leading our ISE interview prep workshop.</p>
+              </div>
+              <div class="reflection-points">
+                <div class="r-block">
+                  <span class="r-label">Key message</span>
+                  <p>Sinead English broke down how employers design candidate assessments, review CVs, and score competency interview answers, preparing us directly for our upcoming Hilt mock interviews and Residency 1 applications.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">What surprised me</span>
+                  <p>How heavily interviewers reward concise, structured examples with measurable outcomes over general claims about hard work or enthusiasm, and how quickly a vague answer loses marks even when the candidate has strong technical skills.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">How it challenged my thinking</span>
+                  <p>I previously assumed strong technical projects would speak for themselves on a CV, but Sinead showed that engineering work only helps in an interview if I can explain the problem, my specific actions, and the verified result clearly under pressure.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">Future influence</span>
+                  <p>I connected with Sinead on LinkedIn and am preparing focused, evidence-backed stories linking my Java system utility, AWS DevOps pipeline, and football team leadership ahead of my mock interview.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Speaker 2: Eoin O'Brien -->
+          <article class="speaker-entry">
+            <div class="speaker-header">
+              <div class="talk-meta">GUEST SPEAKER · EOIN O'BRIEN (FOUNDER, STOKKA &amp; TRAKWORX)</div>
+              <h3>Complementary Teams, Adaptation &amp; Candid Problem Discovery</h3>
+            </div>
+            <div class="speaker-split no-media">
+              <div class="reflection-points">
+                <div class="r-block">
+                  <span class="r-label">Key message</span>
+                  <p>Eoin O'Brien shared his journey from a university final-year project to founding Trakworx with two close classmates, pivoting from hospital patient tracking to COVID contact tracing when the market shifted, and later bootstrapping Stokka with experienced co-founders.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">What surprised me</span>
+                  <p>How important it is to partner with teammates whose strengths balance your own weaknesses, alongside the practical trade-offs where taking external investor funding can pressure a startup into hiring early and reduce founder control.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">How it challenged my thinking</span>
+                  <p>Instead of gravitating only toward teammates with identical habits or staying overly polite in conversations, I saw why candid feedback, spotting real problems people actually face, and delivering tangible value on your CV matter far more than chasing hype.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">Future influence</span>
+                  <p>I will actively talk to more people, ask direct questions to uncover genuine user problems, and focus on shipping strong, demonstrable projects for my CV across my upcoming residencies.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Speaker 3: Gillian Place -->
+          <article class="speaker-entry">
+            <div class="speaker-header">
+              <div class="talk-meta">CAREERS LAB WORKSHOP · GILLIAN PLACE</div>
+              <h3>Balancing Structure and Flexibility in Planning</h3>
+            </div>
+            <div class="speaker-split">
+              <div class="polaroid-card tilt-right">
+                <div class="tape"></div>
+                <img src="assets/gillian-tower.jpg" alt="Spaghetti and marshmallow tower planning activity in Gillian Place workshop" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">Spaghetti &amp; marshmallow tower planning activity.</p>
+              </div>
+              <div class="reflection-points">
+                <div class="r-block">
+                  <span class="r-label">Key message</span>
+                  <p>Gillian Place explored career and project planning through balancing cost, time, and scope, using a hands-on spaghetti and marshmallow tower challenge alongside reflections on her career transitions across aviation and medtech.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">What surprised me</span>
+                  <p>Even after our group spent more time planning upfront than most teams, we still had to adapt mid-build as constraints tightened and other groups changed tactics, while her eight-and-a-half-year aviation contract showed how steady progression can mask slower technical growth.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">How it challenged my thinking</span>
+                  <p>I used to view planning as either rigid rules or pure improvisation. Reflecting on my own Semester 1 coursework, I saw how unchecked scope on a DevOps build can squeeze study time for other modules, whereas clear boundaries keep delivery sustainable.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">Future influence</span>
+                  <p>Going forward, I will set clear scope milestones early while keeping room to adapt, and when evaluating residencies I will ask about mentorship, code standards, and continuous learning rather than job titles alone.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Speaker 4: Brian Flynn -->
+          <article class="speaker-entry">
+            <div class="speaker-header">
+              <div class="talk-meta">GUEST SPEAKER · BRIAN FLYNN (FOUNDER, SHANNONSIDE CAPITAL)</div>
+              <h3>Where Software Meets Investment Decisions</h3>
+            </div>
+            <div class="speaker-split">
+              <div class="polaroid-card tilt-right">
+                <div class="tape"></div>
+                <img src="assets/brian-flynn-slide.jpg" alt="Slide from Brian Flynn's talk on sustainable competitive advantage core concepts" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">From Brian Flynn's talk slides (Shannonside Capital).</p>
+              </div>
+              <div class="reflection-points">
+                <div class="r-block">
+                  <span class="r-label">Key message</span>
+                  <p>Brian Flynn, a UL graduate, founded Shannonside Capital, where he leads both investment research and the development team. His message was that good investing comes from research and discipline rather than guesswork, supported by software for gathering data, studying companies and testing ideas. Using Zooplus as a case study, he also showed why barriers to entry matter for long-term profit.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">What surprised me</span>
+                  <p>I expected running investment research and leading developers to be two different people's jobs, but Brian does both. Like Eoin's talk, it showed me how far a UL background can take someone.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">How it challenged my thinking</span>
+                  <p>To me, fintech mostly meant banking and payment apps, and finance felt separate from software engineering. At Shannonside the two are closely connected, and developers play a part in how decisions are made.</p>
+                </div>
+                <div class="r-block">
+                  <span class="r-label">Future influence</span>
+                  <p>I'll widen my search beyond typical software companies and consider investment firms where engineering shapes the research itself.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </article>
+
+      <div class="kick-footer" data-next="4" data-prev="2"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 04: PROFESSIONAL & INDUSTRY ENGAGEMENT
+    ========================================================== -->
+    <section class="playbook-page" data-page="4">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 04 / 07</span>
+          <h2>04. Professional &amp; Industry Engagement</h2>
+        </div>
+        <p class="section-intro">An interactive workshop with John Hill from Whop pushed me to go past classroom exercises and launch a real business idea against the clock.</p>
+
+        <div class="speaker-entry">
+          <div class="speaker-header">
+            <div class="talk-meta">INTERACTIVE INDUSTRY SESSION · JOHN HILL (WHOP)</div>
+            <h3>Prototype Speed vs. Real Engineering Implementation</h3>
+          </div>
+          <div class="speaker-split">
+            <div class="polaroid-card tilt-left">
+              <div class="tape"></div>
+              <img src="assets/whop-workshop.jpg" alt="John Hill Whop builder workshop at UL" onerror="this.parentElement.style.display='none';" />
+              <p class="polaroid-caption">John Hill running the live Whop builder session at UL.</p>
+            </div>
+            <div class="reflection-points">
+              <div class="r-block">
+                <span class="r-label">What I expected</span>
+                <p>John had flown in from the United States, so I expected a standard talk about how Whop has grown. Instead, we were building and pitching our own products during the session.</p>
+              </div>
+              <div class="r-block">
+                <span class="r-label">What I learned about industry</span>
+                <p>John offered to fly the top-earning student out to Whop's headquarters in America, which made it feel real. The big lesson for me was that a storefront can look ready very quickly, but the logic underneath takes proper engineering. It's also worth checking that people want something before spending ages building it.</p>
+              </div>
+              <div class="r-block">
+                <span class="r-label">What stood out</span>
+                <p>Thinking about the business and the customer first. In my notebook, I sketched out an event ticketing platform using Whop's payments, with a plan to contact event organisers and see if they'd be interested.</p>
+              </div>
+              <div class="r-block">
+                <span class="r-label">What I will do next</span>
+                <p>I connected with John on LinkedIn afterwards. Now I try to test ideas with real users early, while still making sure the engineering and testing are done properly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="kick-footer" data-next="5" data-prev="3"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 05: BEYOND THE CLASSROOM
+    ========================================================== -->
+    <section class="playbook-page" data-page="5">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 05 / 07</span>
+          <h2>05. Beyond the Classroom</h2>
+        </div>
+        <p class="section-intro">Outside lectures, football is my thing, both playing and helping with coaching. It carries into how I work in a team.</p>
+
+        <div class="beyond-grid">
+          <!-- Card 1: UL Wolves Freshers Cup Win -->
+          <article class="beyond-card">
+            <div class="polaroid-pair">
+              <div class="polaroid-card tilt-left">
+                <div class="tape"></div>
+                <img src="assets/ul-wolves-cup1.jpg" alt="UL Wolves Freshers squad celebrating cup win" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">UL Wolves Cup Champions · Squad</p>
+              </div>
+              <div class="polaroid-card tilt-right">
+                <div class="tape"></div>
+                <img src="assets/ul-wolves-cup2.jpg" alt="UL Wolves Freshers cup trophy photo" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">Lifting the silverware at UL</p>
+              </div>
+            </div>
+            <div class="beyond-body">
+              <div class="talk-meta">UNIVERSITY SPORT · UL WOLVES FRESHERS (CUP CHAMPIONS)</div>
+              <h3>Winning Silverware &amp; Intervarsity Teamwork</h3>
+              <p><strong>My contribution:</strong> I play central midfield for the UL Wolves freshers and helped the team win a recent cup, while keeping up with first-year ISE labs and deadlines.</p>
+              <p><strong>Impact on others &amp; myself:</strong> Coming from different courses, we had to click quickly. It showed me how much trust, talking and planning my week matter.</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Ennis Town FC -->
+          <article class="beyond-card">
+            <div class="polaroid-single">
+              <div class="polaroid-card tilt-right">
+                <div class="tape"></div>
+                <img src="assets/ennis-town.jpg" alt="Ennis Town FC cup squad" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">Ennis Town FC · National Cup Round of 16</p>
+              </div>
+            </div>
+            <div class="beyond-body">
+              <div class="talk-meta">CLUB FOOTBALL · ENNIS TOWN FC</div>
+              <h3>Local Cup Titles &amp; National Cup Round of 16</h3>
+              <p><strong>My contribution:</strong> I played central midfield for Ennis Town FC, helping us win local cups and reach the National Cup Round of 16.</p>
+              <p><strong>Impact on others &amp; myself:</strong> Big knockout games taught me to keep my head, pick teammates up after a setback and own my part when things turn against us.</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Avenue United -->
+          <article class="beyond-card">
+            <div class="polaroid-single">
+              <div class="polaroid-card tilt-left">
+                <div class="tape"></div>
+                <img src="assets/avenue-united.jpg" alt="Avenue United Ennis squad" onerror="this.parentElement.style.display='none';" />
+                <p class="polaroid-caption">Avenue United Ennis · Matchday Squad</p>
+              </div>
+            </div>
+            <div class="beyond-body">
+              <div class="talk-meta">CLUB FOOTBALL · AVENUE UNITED ENNIS</div>
+              <h3>Playmaker Vision &amp; Team Accountability</h3>
+              <p><strong>My contribution:</strong> I play midfield for Avenue United in Ennis, focusing on creating chances. That has earned me Player of the Tournament, Most Assists and Best Playmaker.</p>
+              <p><strong>Impact on others &amp; myself:</strong> I care more about setting others up and keeping our shape than about my own stats.</p>
+            </div>
+          </article>
+
+          <!-- Coaching -->
+          <article class="beyond-card">
+            <div class="beyond-body">
+              <div class="talk-meta">COACHING · ENNIS TOWN</div>
+              <h3>Helping Coach Kids' Soccer</h3>
+              <p><strong>My contribution:</strong> I spent a summer helping out with soccer coaching for kids in Ennis Town. It put me on the other side for once: instead of taking instructions, I was helping younger players.</p>
+              <p><strong>Impact on others &amp; myself:</strong> For the kids, I hope it meant another person there to encourage them and help them enjoy their football. For me, it showed that knowing how to do something and explaining it are two different skills. With children, you have to keep things simple, be patient and stay positive when something doesn't work the first time.</p>
+            </div>
+          </article>
+
+        </div>
+      </article>
+
+      <div class="kick-footer" data-next="6" data-prev="4"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 06: HOW I DEVELOPED THIS YEAR
+    ========================================================== -->
+    <section class="playbook-page" data-page="6">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 06 / 07</span>
+          <h2>06. How I Developed This Year</h2>
+        </div>
+        <p class="section-intro">This year I had to catch up in Java, and get better at research, referencing, systems and cloud work.</p>
+
+        <div class="dev-pillars">
+          <!-- Pillar 1: Glucksman Library Assignment Toolkit & Quiz -->
+          <div class="pillar-card pillar-card-wide">
+            <div class="pillar-split">
+              <div class="pillar-media-stack">
+                <div class="polaroid-card">
+                  <div class="tape"></div>
+                  <img src="assets/library-toolkit.png" alt="Glucksman Library Assignment Toolkit completed modules on Brightspace" onerror="this.parentElement.style.display='none';" />
+                  <p class="polaroid-caption">Completed all 7 Library Toolkit modules on Brightspace.</p>
+                </div>
+                <div class="polaroid-card">
+                  <div class="tape"></div>
+                  <img src="assets/library-quiz.png" alt="Library Assignment Toolkit Quiz grade of 96.43 percent" onerror="this.parentElement.style.display='none';" />
+                  <p class="polaroid-caption">CS4431 Library Toolkit Quiz Result: 96.43% (27/28).</p>
+                </div>
+              </div>
+              <div class="pillar-text">
+                <div class="talk-meta">UL ACADEMIC SKILLS · COMPLETED DECEMBER 2026</div>
+                <h3>Glucksman Library Assignment Toolkit &amp; Library Skills</h3>
+                <p><strong>Situation:</strong> I completed all seven modules of the Glucksman Library Assignment Toolkit, and scored 96.43% (27/28) on the CS4431 quiz.</p>
+                <p><strong>Learning:</strong> I learned how to search properly using Boolean operators, judge whether a source can be trusted with the CRAAP test, tell a reference list from a bibliography and use UL Harvard referencing correctly.</p>
+                <p><strong>Application &amp; Next Step:</strong> I've used this in my reflections and will use it for residency reports.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Java catch-up -->
+          <div class="pillar-card pillar-card-wide">
+            <div class="talk-meta">FIRST SEMESTER · LEARNING CURVE</div>
+            <h3>Catching Up in Java</h3>
+            <p><strong>Situation:</strong> I came into the course not knowing much and felt behind. I did really badly in my first Java course because I didn't have the basics.</p>
+            <p><strong>Learning:</strong> The hardest part was not knowing where to start. Going back to the basics and taking my time helped me learn more efficiently, and so did asking for help.</p>
+            <p><strong>Application:</strong> I studied the basics and asked friends who had done this kind of thing before to help me.</p>
+            <p><strong>Next step:</strong> New things still take me a while to click, and some of my programming languages are weak, so I want to keep practising them.</p>
+          </div>
+
+          <!-- Pillar 2: CS4421 DevOps -->
+          <div class="pillar-card">
+            <div class="talk-meta">CS4421 DEVOPS · CLOUD &amp; AUTOMATION</div>
+            <h3>Containerised Web App with AWS &amp; CI/CD</h3>
+            <p><strong>Situation:</strong> For our DevOps module, I built and deployed a containerised web app using Docker, GitHub Actions and AWS (S3, CloudFront, ECS and ECR).</p>
+            <p><strong>Learning:</strong> I saw how a pipeline can check a build, run health checks, keep staging separate from production and roll back safely if a release fails.</p>
+            <p><strong>Application &amp; Next Step:</strong> I now treat passing checks and a tested rollback as a must before merging. Next, I want to get better at Infrastructure as Code with AWS CDK.</p>
+          </div>
+
+          <!-- Pillar 3: Computer Organisation Java Tool -->
+          <div class="pillar-card">
+            <div class="talk-meta">COMPUTER ORGANISATION · TEAM SYSTEMS PROJECT</div>
+            <h3>Linux Hardware Analysis Tool in Java</h3>
+            <p><strong>Situation:</strong> I worked in a team on a Java tool that reads information from Linux to report on the CPU, cache, memory and connected devices.</p>
+            <p><strong>Learning:</strong> Using branches, pull requests and reviews made me more comfortable with Linux, splitting Java into clear modules and debugging with others.</p>
+            <p><strong>Application &amp; Next Step:</strong> I've taken the same careful approach into my C labs, where I pay more attention to memory. Writing more efficient algorithms is what I'm working on next.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="kick-footer" data-next="7" data-prev="5"></div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 07: WHERE AM I GOING NEXT & DECLARATIONS
+    ========================================================== -->
+    <section class="playbook-page" data-page="7">
+      <article class="card">
+        <div class="page-head">
+          <span class="mono-tag">PORTFOLIO · PAGE 07 / 07</span>
+          <h2>07. Where Am I Going Next?</h2>
+        </div>
+        <p class="section-intro">This year I went from writing small scripts on my own to building tested software that teammates review. Over the next twelve months, I want employers to see someone dependable, who communicates well, takes responsibility and writes code that holds up. New things still take me a while to click, and some of my programming languages need work.</p>
+
+        <div class="goals-grid">
+          <div class="goal-card">
+            <div class="talk-meta">GOAL 01 · TARGET: SPRING 2027</div>
+            <h3>Secure a Strong Residency 1 Placement</h3>
+            <p><strong>Why it matters:</strong> I want real experience in a team that takes code review, reliability and mentoring seriously.</p>
+            <p><strong>Action plan:</strong> Do my Hilt mock interview, keep my CV and portfolio current with working demos, apply early and prepare questions about mentoring and ownership.</p>
+          </div>
+
+          <div class="goal-card">
+            <div class="talk-meta">GOAL 02 · TARGET: ONGOING WEEKLY</div>
+            <h3>Build Technical Interview &amp; Algorithmic Fluency</h3>
+            <p><strong>Why it matters:</strong> Technical interviews can test problem solving, so I need to practise regularly.</p>
+            <p><strong>Action plan:</strong> Solve three LeetCode problems a week in Java and C using the NeetCode roadmap, and explain the time and space complexity out loud.</p>
+          </div>
+
+          <div class="goal-card">
+            <div class="talk-meta">GOAL 03 · TARGET: MAY 2027</div>
+            <h3>Strengthen Cloud &amp; DevOps Engineering Judgment</h3>
+            <p><strong>Why it matters:</strong> Our CS4421 pipeline showed me how much safe deployment, monitoring and rollback matter.</p>
+            <p><strong>Action plan:</strong> Add automated checks, separate environments, health endpoints and written rollback steps to my own AWS projects.</p>
+          </div>
+
+          <div class="goal-card">
+            <div class="talk-meta">GOAL 04 · TARGET: SUMMER 2027</div>
+            <h3>Ship a Full-Stack Cloud Project with Real Users</h3>
+            <p><strong>Why it matters:</strong> I want to show I can handle a whole project myself, outside of coursework.</p>
+            <p><strong>Action plan:</strong> Build and launch a full-stack web app in TypeScript and Java, get feedback from real users and improve it.</p>
+          </div>
+        </div>
+
+        <div class="resources-box">
+          <h3>Curated Reading &amp; Learning Resources</h3>
+          <ul class="resource-list">
+            <li><strong>The Pragmatic Programmer</strong> by Andrew Hunt &amp; David Thomas: Practical habits on engineering ownership, debugging, and writing adaptable software.</li>
+            <li><strong>CV and Interview 101</strong> by Sinead English: Structured guidance on evidencing technical projects and preparing for competency interviews.</li>
+            <li><strong>NeetCode Roadmap &amp; LeetCode</strong>: Step-by-step data structures and algorithms practice for technical residency assessments.</li>
+            <li><strong>AWS Skill Builder &amp; Official Documentation</strong>: Hands-on labs for ECS containers, IAM security, CloudFront, and cloud architecture patterns.</li>
+            <li><strong>The Phoenix Project</strong> by Gene Kim, Kevin Behr &amp; George Spafford: An accessible guide to DevOps flow, deployment bottlenecks, and team reliability.</li>
+            <li><strong>The Pragmatic Engineer Newsletter</strong> by Gergely Orosz: Real-world insights into how modern software teams ship, test, and scale products.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ACADEMIC INTEGRITY & GENERATIVE AI DECLARATIONS -->
+      <footer id="declarations" class="card">
+        <div class="section-tag">APPENDIX // ACADEMIC INTEGRITY &amp; DECLARATIONS</div>
+        <div class="declarations-grid">
+          <div>
+            <h3>Plagiarism Declaration</h3>
+            <p class="muted">
+              I declare that this material, which I now submit for assessment, is entirely my own original work and has not been taken from the work of others, save and to the extent that such work has been cited and acknowledged within the text. I understand that plagiarism, collusion, and copying are grave and serious offences in the University of Limerick and accept the penalties that would be imposed should I engage in plagiarism, collusion, or copying. This assignment, or any part of it, has not been previously submitted by me or any other person for assessment on this or any other course of study.
+            </p>
+            <p class="muted signature-line"><strong>Signed:</strong> Huzaif Shaikh · Immersive Software Engineering, University of Limerick</p>
+          </div>
+          <div>
+            <h3>Declaration of Generative AI Use</h3>
+            <p class="muted">
+              I declare that generative AI tools were used strictly as a coding and editorial assistant to help structure the HTML/CSS/JS layout of this portfolio website and refine grammar and clarity based on my own personal notes, reflections, coursework, and uploaded photographic evidence. I reviewed, edited, and verified all content before submission, and I take full responsibility for the final material.
+            </p>
+          </div>
+        </div>
+      </footer>
+
+      <div class="kick-footer" data-next="0" data-prev="6"></div>
+    </section>
+  </div>
+
+  <script src="script.js?v=2"></script>
+<script>
+// Replaces the ball footer; reuses the top nav buttons so script.js still does the page switching.
+window.addEventListener('load', () => {
+  const names = ['Home','About Me','Learn More','Learned From Others','Industry','Beyond the Classroom','How I Developed','Where Next?'];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const wipe = document.createElement('div');
+  wipe.className = 'wipe';
+  wipe.innerHTML = '<div><span></span><strong></strong><i></i></div>';
+  document.body.appendChild(wipe);
+  let busy = false;
+  const go = n => {
+    const move = () => { document.querySelector(`.dot-btn[data-goto="${n}"]`).click(); window.scrollTo({top: 0, behavior: 'instant'}); };
+    if (still) return move();
+    if (busy) return;
+    busy = true;
+    wipe.querySelector('span').textContent = n ? '0' + n : 'HS';
+    wipe.querySelector('strong').textContent = names[n];
+    wipe.classList.add('run');
+    setTimeout(move, 450);
+    setTimeout(() => { wipe.classList.remove('run'); busy = false; }, 1000);
+  };
+  document.querySelectorAll('.kick-footer').forEach(f => {
+    const p = +f.dataset.prev, n = +f.dataset.next;
+    f.innerHTML = `<button type="button" class="pager prev"><small>\u2190 Previous</small><b>${names[p]}</b></button><button type="button" class="pager next"><small>Next \u2192</small><b>${names[n]}</b></button>`;
+    f.querySelector('.prev').onclick = e => { e.stopPropagation(); go(p); };
+    f.querySelector('.next').onclick = e => { e.stopPropagation(); go(n); };
+  });
+});
+</script>
+</body>
+</html>
