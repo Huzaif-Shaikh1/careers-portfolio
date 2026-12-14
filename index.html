@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Huzaif Shaikh | Playmaker Tactical Playbook</title>
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=10" />
 </head>
 <body>
   <div class="playbook-shell">
@@ -21,7 +21,7 @@
       <nav class="page-dots" aria-label="Playbook pages">
         <button type="button" class="dot-btn active" data-goto="0">Home</button>
         <button type="button" class="dot-btn" data-goto="1" title="Section 01">About Me</button>
-        <button type="button" class="dot-btn" data-goto="2" title="Section 02">Values</button>
+        <button type="button" class="dot-btn" data-goto="2" title="Section 02">Learn More</button>
         <button type="button" class="dot-btn" data-goto="3" title="Section 03">From Others</button>
         <button type="button" class="dot-btn" data-goto="4" title="Section 04">Industry</button>
         <button type="button" class="dot-btn" data-goto="5" title="Section 05">Beyond</button>
@@ -41,6 +41,7 @@
     ========================================================== -->
     <section class="playbook-page active" data-page="0">
       <div class="cover-hero">
+        <img class="cover-pixel-art" src="assets/hero-pixel.png" alt="Pixel-art illustration of Huzaif playing football on a sunny pitch" />
         <div class="cover-hero-overlay">
           <div class="cover-intro">
             <p class="eyebrow">CAREERS LAB PORTFOLIO · 2026 EDITION</p>
@@ -186,18 +187,27 @@
 
         <div class="values-grid">
           <article class="value-item">
+            <div class="player-strip">PLAYER STAT · OWNERSHIP</div>
+            <div class="polaroid-card"><div class="tape"></div><img src="assets/value-ownership.jpg" alt="Owning the job" onerror="this.parentElement.style.display='none';" /><p class="polaroid-caption">Owning the job</p></div>
             <h3>01. Own the Outcome, Not Just the Task</h3>
             <p>If I take something on, I want people to be able to rely on it, whether that's opening a shop in the morning in Ennis or putting a web app live on AWS. In my CS4421 DevOps project, I set up automated checks, health endpoints and a rollback drill, so a broken release recovered automatically with zero downtime. My retail and repair jobs at Ipear, Gadget Repair and Homesavers taught me something similar: when a customer has a problem, you deal with it instead of passing it on. On residency, I want to be trusted to see a feature through and check that it actually works.</p>
+          <ul class="value-tags"><li>DevOps project</li><li>Retail &amp; repair</li></ul>
           </article>
 
           <article class="value-item">
+            <div class="player-strip">PLAYER STAT · TEAMWORK</div>
+            <div class="polaroid-card"><div class="tape"></div><img src="assets/value-teamwork.jpg" alt="Teamwork with the UL Wolves" onerror="this.parentElement.style.display='none';" /><p class="polaroid-caption">Teamwork with the UL Wolves</p></div>
             <h3>02. Collaborative Teamwork &amp; Clear Communication</h3>
             <p>Playing central midfield for UL Wolves, Avenue United and Ennis Town FC has taught me that a team only works if people talk. A playmaker links everyone up and creates space for others. I tried to do that in our Computer Organisation team project, where we built a Linux System Information tool in Java. We used separate Git branches, clear pull requests and regular check-ins, and brought the CPU, cache, memory and device parts together without merge conflicts.</p>
+          <ul class="value-tags"><li>Central midfield</li><li>Team project</li></ul>
           </article>
 
           <article class="value-item">
+            <div class="player-strip">PLAYER STAT · GROWTH</div>
+            <div class="polaroid-card"><div class="tape"></div><img src="assets/value-growth.jpg" alt="Learning by building" onerror="this.parentElement.style.display='none';" /><p class="polaroid-caption">Learning by building</p></div>
             <h3>03. Steady Growth Through Practical Building</h3>
             <p>Moving from a PLC into ISE meant learning a lot of new things quickly. I learn best by building. Linux terminals, Docker, memory management in C and hardware inspection in Java all felt strange at first. Breaking them into small pieces and testing each one is what made them click, and I expect to use the same approach with new codebases on residency.</p>
+          <ul class="value-tags"><li>PLC to ISE</li><li>Java &amp; C</li></ul>
           </article>
         </div>
       </article>
@@ -258,7 +268,12 @@
               <div class="talk-meta">GUEST SPEAKER · EOIN O'BRIEN (FOUNDER, STOKKA &amp; TRAKWORX)</div>
               <h3>Complementary Teams, Adaptation &amp; Candid Problem Discovery</h3>
             </div>
-            <div class="speaker-split no-media">
+            <div class="speaker-split" style="display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start;">
+  <div style="flex:1 1 250px; max-width:350px;">
+    <img src="assets/eoin-obrien-talk.jpg"
+         alt="Eoin O'Brien giving his guest talk"
+         style="width:100%; height:auto; border-radius:8px;">
+  </div>
               <div class="reflection-points">
                 <div class="r-block">
                   <span class="r-label">Key message</span>
@@ -266,11 +281,11 @@
                 </div>
                 <div class="r-block">
                   <span class="r-label">What surprised me</span>
-                  <p>How important it is to partner with teammates whose strengths balance your own weaknesses, alongside the practical trade-offs where taking external investor funding can pressure a startup into hiring early and reduce founder control.</p>
+                  <p>How important it is to partner with teammates whose strengths balance your own weaknesses, that alone can make or break you in the future.</p>
                 </div>
                 <div class="r-block">
                   <span class="r-label">How it challenged my thinking</span>
-                  <p>Instead of gravitating only toward teammates with identical habits or staying overly polite in conversations, I saw why candid feedback, spotting real problems people actually face, and delivering tangible value on your CV matter far more than chasing hype.</p>
+                  <p>Instead of gravitating only toward teammates with identical habits or staying overly polite in conversations, we need to realise what peopels actual intentions are.</p>
                 </div>
                 <div class="r-block">
                   <span class="r-label">Future influence</span>
@@ -303,7 +318,7 @@
                 </div>
                 <div class="r-block">
                   <span class="r-label">How it challenged my thinking</span>
-                  <p>I used to view planning as either rigid rules or pure improvisation. Reflecting on my own Semester 1 coursework, I saw how unchecked scope on a DevOps build can squeeze study time for other modules, whereas clear boundaries keep delivery sustainable.</p>
+                  <p>I used to view planning as just simple and easy. Reflecting on my own Semester 1 results , its not easy and it is the important step to make first.</p>
                 </div>
                 <div class="r-block">
                   <span class="r-label">Future influence</span>
@@ -319,12 +334,12 @@
               <div class="talk-meta">GUEST SPEAKER · BRIAN FLYNN (FOUNDER, SHANNONSIDE CAPITAL)</div>
               <h3>Where Software Meets Investment Decisions</h3>
             </div>
-            <div class="speaker-split">
-              <div class="polaroid-card tilt-right">
-                <div class="tape"></div>
-                <img src="assets/brian-flynn-slide.jpg" alt="Slide from Brian Flynn's talk on sustainable competitive advantage core concepts" onerror="this.parentElement.style.display='none';" />
-                <p class="polaroid-caption">From Brian Flynn's talk slides (Shannonside Capital).</p>
-              </div>
+<div class="speaker-split">
+  <div class="polaroid-card tilt-right">
+    <div class="tape"></div>
+    <img src="assets/brian-flynn-talk.jpg" alt="Brian Flynn giving his guest talk" onerror="this.parentElement.style.display='none';" />
+    <p class="polaroid-caption">Brian Flynn speaking at his guest talk.</p>
+  </div>
               <div class="reflection-points">
                 <div class="r-block">
                   <span class="r-label">Key message</span>
@@ -468,6 +483,13 @@
 
           <!-- Coaching -->
           <article class="beyond-card">
+            <div class="polaroid-single">
+  <div class="polaroid-card tilt-right">
+    <div class="tape"></div>
+    <img src="assets/coaching-camp.jpg" alt="Summer soccer camp in Ennis">
+    <p class="polaroid-caption">Helping out at a summer soccer camp in Ennis</p>
+  </div>
+</div>
             <div class="beyond-body">
               <div class="talk-meta">COACHING · ENNIS TOWN</div>
               <h3>Helping Coach Kids' Soccer</h3>
@@ -630,35 +652,7 @@
     </section>
   </div>
 
-  <script src="script.js?v=2"></script>
-<script>
-// Replaces the ball footer; reuses the top nav buttons so script.js still does the page switching.
-window.addEventListener('load', () => {
-  const names = ['Home','About Me','Learn More','Learned From Others','Industry','Beyond the Classroom','How I Developed','Where Next?'];
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const wipe = document.createElement('div');
-  wipe.className = 'wipe';
-  wipe.innerHTML = '<div><span></span><strong></strong><i></i></div>';
-  document.body.appendChild(wipe);
-  let busy = false;
-  const go = n => {
-    const move = () => { document.querySelector(`.dot-btn[data-goto="${n}"]`).click(); window.scrollTo({top: 0, behavior: 'instant'}); };
-    if (still) return move();
-    if (busy) return;
-    busy = true;
-    wipe.querySelector('span').textContent = n ? '0' + n : 'HS';
-    wipe.querySelector('strong').textContent = names[n];
-    wipe.classList.add('run');
-    setTimeout(move, 450);
-    setTimeout(() => { wipe.classList.remove('run'); busy = false; }, 1000);
-  };
-  document.querySelectorAll('.kick-footer').forEach(f => {
-    const p = +f.dataset.prev, n = +f.dataset.next;
-    f.innerHTML = `<button type="button" class="pager prev"><small>\u2190 Previous</small><b>${names[p]}</b></button><button type="button" class="pager next"><small>Next \u2192</small><b>${names[n]}</b></button>`;
-    f.querySelector('.prev').onclick = e => { e.stopPropagation(); go(p); };
-    f.querySelector('.next').onclick = e => { e.stopPropagation(); go(n); };
-  });
-});
-</script>
+  <script src="script.js?v=10"></script>
+
 </body>
 </html>
